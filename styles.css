@@ -137,6 +137,10 @@ nav .botg:hover{
     margin-bottom: 30px;
 }
 
+.junto {
+    display: flex;
+    flex-direction: row;
+}
 .ruleta{
 	margin:0;
 	padding:0;
@@ -282,7 +286,16 @@ nav .botg:hover{
    SECCIONES
 ========================= */
 
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
 
+.section h2 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
 
 .mesa {
     color: white;
