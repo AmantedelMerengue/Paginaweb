@@ -1,49 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>El Fichero</title>
 
     <!-- Conexión con CSS -->
-    <link rel="stylesheet" href="styles.css">
-</head>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-<body>
-<section class="merengue">
-    <header>
+  <body>
+    <section class="merengue">
+      <header>
         <div class="logo">
-            <img src="logo.png" alt="" width="75px">
+          <img src="logo.png" alt="" width="75px" />
         </div>
 
         <nav>
-            <a href="#inicio" class="botr">Inicio</a>
-            <a href="#nosotros" class="botg">Nosotros</a>
-            <a href="#servicios" class="botr">Juegos</a>
-            <a href="#clientes" class="botg">Clientes</a>
-             <a href="#fotos" class="botg">Sucursales</a>
-            <a href="#contacto" class="botr">Contacto</a>
-            <button onclick="location.href='registro.html'" class="BT">Registrate</button>
+          <a href="#inicio" class="botr">Inicio</a>
+          <a href="#nosotros" class="botg">Nosotros</a>
+          <a href="#servicios" class="botr">Juegos</a>
+          <a href="#clientes" class="botg">Clientes</a>
+          <a href="#fotos" class="botg">Sucursales</a>
+          <a href="#contacto" class="botr">Contacto</a>
+          <button onclick="location.href = 'registro.html'" class="BT">
+            Registrate
+          </button>
         </nav>
-    </header>
-    <div class="junto">
+      </header>
+      <div class="junto">
         <div id="inicio" class="hero">
-            <div class="hero-text">
-                <h1>Bienvenido a Mejor Casino de Pereira</h1>
-                <p>
-                    En el casino El Fichero usted podra ganar millones de pesos con tan solo algunas pocas apuestas <br>
-                    Recuerda lo que decia Batman: "Siempre apuestale al negro"
-                </p>
-                <button onclick="mostrarMensaje()">
-                    Todo o Nada
-                </button>
-            </div>
+          <div class="hero-text">
+            <h1>Bienvenido a Mejor Casino de Pereira</h1>
+            <p>
+              En el casino El Fichero usted podra ganar millones de pesos con
+              tan solo algunas pocas apuestas <br />
+              Recuerda lo que decia Batman: "Siempre apuestale al negro"
+            </p>
+            <button onclick="mostrarMensaje()">Todo o Nada</button>
+          </div>
         </div>
-     <div class="ruleta">
-        <button id="spin">spin</button>
-        <span class="arrow"></span>
-        <div class="conRuleta">
+        <div class="ruleta">
+          <button id="spin">spin</button>
+          <span class="arrow"></span>
+          <div class="conRuleta">
             <div class="uno">1</div>
             <div class="dos">2</div>
             <div class="tres">3</div>
@@ -60,261 +61,221 @@
             <div class="catorce">14</div>
             <div class="quince">15</div>
             <div class="cero">0</div>
-     </div>
-
-    </div>
-    </div>
-</section>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- =========================
          NOSOTROS
     ========================== -->
     <section id="nosotros" class="section">
+      <h2>Sobre Nosotros</h2>
 
-        <h2>Sobre Nosotros</h2>
-
-        <p class="texto-centro">
-            Nosotros somos un casino de alta sociedad y alta ganancias a nuestros clientes
-        </p>
-
+      <p class="texto-centro">
+        Nosotros somos un casino de alta sociedad y alta ganancias a nuestros
+        clientes
+      </p>
     </section>
-
 
     <!-- =========================
          SERVICIOS
     ========================== -->
     <section id="servicios" class="section fondo">
+      <h2>Juegos</h2>
 
-        <h2>Juegos</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Black Jack</h3>
+          <p>
+            Sabes sumar? si es asi no desaproveches de no solo sumar las
+            cartas<br />
+            sino tambien sumar elgunos pesos a tu cuenta.
+          </p>
 
-        <div class="cards">
-
-            <div class="card">
-                <h3>Black Jack</h3>
-                <p>
-                Sabes sumar? si es asi no desaproveches de no solo sumar las cartas<br>
-                    sino tambien sumar elgunos pesos a tu cuenta.
-                </p>
-
-                <button onclick="mostrarServicio('BLACK JACK')">
-                    Ver más
-                </button>
-            </div>
-
-
-            <div class="card">
-                <h3>Ruleta</h3>
-                <p>
-                  Te sientes con suerte? entonces porque no lo pones a prueba con nuestra ruleta<br>
-                    apuesta apuesta apuesta gana gana gana.
-                </p>
-
-                <button onclick="mostrarServicio('RULETA')">
-                    Ver más
-                </button>
-            </div>
-            <!--XDd-->
-
-            <div class="card">
-                <h3>Poker</h3>
-                <p>
-                  Un clasico entre casinos donde no solo importa el la cartas sino tambien saber como actuan las personas y como actuas tu, bienvenido a juegos mentales.  
-                </p>
-
-                <button onclick="mostrarServicio('POKER')">
-                    Ver más
-                </button>
-            </div>
-
+          <button onclick="mostrarServicio('BLACK JACK')">Ver más</button>
         </div>
 
+        <div class="card">
+          <h3>Ruleta</h3>
+          <p>
+            Te sientes con suerte? entonces porque no lo pones a prueba con
+            nuestra ruleta<br />
+            apuesta apuesta apuesta gana gana gana.
+          </p>
+
+          <button onclick="mostrarServicio('RULETA')">Ver más</button>
+        </div>
+        <!--XDd-->
+
+        <div class="card">
+          <h3>Poker</h3>
+          <p>
+            Un clasico entre casinos donde no solo importa el la cartas sino
+            tambien saber como actuan las personas y como actuas tu, bienvenido
+            a juegos mentales.
+          </p>
+
+          <button onclick="mostrarServicio('POKER')">Ver más</button>
+        </div>
+      </div>
     </section>
 
     <section id="clientes" class="section">
-        <h1>Clientes</h1>
-        <p>Aqui podemos ver alguno de nuestros clientes que estan totalmente satisfechos con nuestros casino.</p>
-        <div class="clien">
-            <div class="client">
-                <img src="pobre.jpg" alt="">
-                <h1>Antonio</h1>
-                <p>Aposte todas las cosas que tenia al rojo y perdi pero despues logre tener un negocio y luego lo perdi en una apuesta con un tipo que ni recuerdon como se llama, pero disfutre el procedimiento</p>
-            </div>
-            <div class="client">
-                <img src="rico.jpg" alt="">
-                <h1>Fernando</h1>
-                <p>Gracias a este casino me volvi millonario luego de ganarle una empresa a un señor en poker y no arepiento de nada</p>
-            </div>
-            <div class="client">
-                <img src="elon.jfif" alt="">
-                <h1>Elon Musk</h1>
-                <p>Hola soy Elon Musk 100% real no fake y gracias al casino el Fichero tengo la compañia que tengo ahora, crees que uno forma una compañia haciendo autos voladores y mandar misiles a marte, el que no arriesga no gana</p>
-            </div>
+      <h1>Clientes</h1>
+      <p>
+        Aqui podemos ver alguno de nuestros clientes que estan totalmente
+        satisfechos con nuestros casino.
+      </p>
+      <div class="clien">
+        <div class="client">
+          <img src="pobre.jpg" alt="" />
+          <h1>Antonio</h1>
+          <p>
+            Aposte todas las cosas que tenia al rojo y perdi pero despues logre
+            tener un negocio y luego lo perdi en una apuesta con un tipo que ni
+            recuerdon como se llama, pero disfutre el procedimiento
+          </p>
         </div>
-
+        <div class="client">
+          <img src="rico.jpg" alt="" />
+          <h1>Fernando</h1>
+          <p>
+            Gracias a este casino me volvi millonario luego de ganarle una
+            empresa a un señor en poker y no arepiento de nada
+          </p>
+        </div>
+        <div class="client">
+          <img src="elon.jfif" alt="" />
+          <h1>Elon Musk</h1>
+          <p>
+            Hola soy Elon Musk 100% real no fake y gracias al casino el Fichero
+            tengo la compañia que tengo ahora, crees que uno forma una compañia
+            haciendo autos voladores y mandar misiles a marte, el que no
+            arriesga no gana
+          </p>
+        </div>
+      </div>
     </section>
-
 
     <!-- =========================
          GALERÍA
     ========================== -->
     <section id="fotos" class="mesa">
-
-        <h2>Sucursales</h2>
-        <p>Aqui podremos ver algunas de nuestras sucursales por todo el mundo, cualquier parecido con otro casino es mera coincidencia</p>
-        <br>
-        <div class="galeria">
-            <div class="foto">
-                <div class="medio"> 
-                    <div class="delante">
-                        <img src="casino1.jfif" alt="">
-                    </div>
-                    <div class="detras">
-                        <h1>Miami</h1>
-                        <p>Miami me lo confirmo asi como confirmamos nuestrra sucursales ahi</p>
-                    </div>
-                </div>
+      <h2>Sucursales</h2>
+      <p>
+        Aqui podremos ver algunas de nuestras sucursales por todo el mundo,
+        cualquier parecido con otro casino es mera coincidencia
+      </p>
+      <br />
+      <div class="galeria">
+        <div class="foto">
+          <div class="medio">
+            <div class="delante">
+              <img src="casino1.jfif" alt="" />
             </div>
-            <div class="foto">
-                <div class="medio"> 
-                    <div class="delante">
-                        <img src="casino2.webp" alt="">
-                    </div>
-                    <div class="detras">
-                        <h1>El Bagre</h1>
-                        <p>Una de nuestras mejores sucursales, quien entra ahi nunca sale</p>
-                    </div>
-                </div>
+            <div class="detras">
+              <h1>Miami</h1>
+              <p>
+                Miami me lo confirmo asi como confirmamos nuestrra sucursales
+                ahi
+              </p>
             </div>
-            <div class="foto">
-                <div class="medio"> 
-                    <div class="delante">
-                        <img src="casino3.jpeg" alt="">
-                    </div>
-                    <div class="detras">
-                        <h1>La Chingada</h1>
-                        <p>El casino mas famoso en Mexico esta en La Chingada y es nuestro</p>
-                    </div>
-                </div>
-            </div>
+          </div>
         </div>
-
+        <div class="foto">
+          <div class="medio">
+            <div class="delante">
+              <img src="casino2.webp" alt="" />
+            </div>
+            <div class="detras">
+              <h1>El Bagre</h1>
+              <p>
+                Una de nuestras mejores sucursales, quien entra ahi nunca sale
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="foto">
+          <div class="medio">
+            <div class="delante">
+              <img src="casino3.jpeg" alt="" />
+            </div>
+            <div class="detras">
+              <h1>La Chingada</h1>
+              <p>
+                El casino mas famoso en Mexico esta en La Chingada y es nuestro
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
-
 
     <!-- =========================
          CALCULADORA
     ========================== -->
     <section class="section fondo">
+      <h2>Calculadora</h2>
 
-        <h2>Calculadora</h2>
+      <div class="calculadora">
+        <input type="number" id="numero1" placeholder="Número 1" />
 
-        <div class="calculadora">
+        <input type="number" id="numero2" placeholder="Número 2" />
+        <input type="number" id="numero3" placeholder="Numero 3" />
+        <div class="botones-calculadora">
+          <button onclick="promedio()">Promedio</button>
 
-            <input
-                type="number"
-                id="numero1"
-                placeholder="Número 1"
-            >
+          <button onclick="sumar()">+</button>
 
-            <input
-                type="number"
-                id="numero2"
-                placeholder="Número 2"
-            >
-            <input
-                type="number"
-                id="numero3"
-                placeholder="Numero 3"
-            >
-            <div class="botones-calculadora">
-                <button onclick="promedio()">
-                    Promedio
-                </button>
+          <button onclick="restar()">-</button>
 
-                <button onclick="sumar()">
-                    +
-                </button>
+          <button onclick="multiplicar()">×</button>
 
-                <button onclick="restar()">
-                    -
-                </button>
-
-                <button onclick="multiplicar()">
-                    ×
-                </button>
-
-                <button onclick="dividir()">
-                    ÷
-                </button>
-
-            </div>
-
-            <h3 id="resultado">
-                Resultado: 0
-            </h3>
-
+          <button onclick="dividir()">÷</button>
         </div>
 
+        <h3 id="resultado">Resultado: 0</h3>
+      </div>
     </section>
-
 
     <!-- =========================
          CONTACTO
     ========================== -->
     <section id="contacto" class="section">
+      <h2>Contacto</h2>
 
-        <h2>Contacto</h2>
+      <form onsubmit="enviarFormulario(event)">
+        <input type="text" id="nombre" placeholder="Nombre" required />
 
-        <form onsubmit="enviarFormulario(event)">
+        <input
+          type="email"
+          id="correo"
+          placeholder="Correo electrónico"
+          required
+        />
 
-            <input
-                type="text"
-                id="nombre"
-                placeholder="Nombre"
-                required
-            >
+        <textarea
+          id="mensaje"
+          placeholder="Escribe tu mensaje"
+          required
+        ></textarea>
 
-            <input
-                type="email"
-                id="correo"
-                placeholder="Correo electrónico"
-                required
-            >
-
-            <textarea
-                id="mensaje"
-                placeholder="Escribe tu mensaje"
-                required
-            ></textarea>
-
-            <button type="submit">
-                Enviar
-            </button>
-
-        </form>
-
+        <button type="submit">Enviar</button>
+      </form>
     </section>
-
 
     <!-- =========================
          PIE DE PÁGINA
     ========================== -->
     <footer>
+      <p>© 2026 El Fichero</p>
 
-        <p>
-            © 2026 El Fichero
-        </p>
-
-        <p>
-            El mejor casino del mundo
-        </p>
-        <span>♤ ♥ ♢ ♧</span>
-
+      <p>El mejor casino del mundo</p>
+      <span>♤ ♥ ♢ ♧</span>
     </footer>
-
 
     <!-- Conexión con JavaScript -->
     <script src="script.js"></script>
-
-</body>
+  </body>
 </html>
