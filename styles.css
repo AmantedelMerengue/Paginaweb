@@ -170,6 +170,23 @@ nav .botg:hover{
     margin-top: -19%;
     margin-left: 25%;
 }
+.Segment-text{
+    position: absolute;
+    left: -35px;
+    bottom: -175px;
+    width: 275px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-90deg);
+    font-size: 10px;
+    font-weight: bold;
+}
+.Segment:nth-child(1){
+    border-bottom: 250px solid red;
+    transform: rotate(0deg);
+}
 
 
 
