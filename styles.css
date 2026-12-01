@@ -148,6 +148,14 @@ nav .botg:hover{
     overflow: hidden;
     color: white;
 }
+#conRuleta{
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+    transition: 5s;
+}
 
 .section {
     padding: 80px 8%;
