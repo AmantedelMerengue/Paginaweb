@@ -156,7 +156,7 @@ nav .botg:hover{
     overflow: hidden;
     transition: 5s;
 }
-.segment{
+.Segment{
     height: 25px;
     width: 200px;
     position: absolute;
@@ -170,6 +170,8 @@ nav .botg:hover{
     margin-top: -19%;
     margin-left: 25%;
 }
+
+
 
 .section {
     padding: 80px 8%;
